@@ -83,13 +83,13 @@ Antes de executar a aplicação, certifique-se de possuir:
 ### 1. Clone o repositório
 
 ```bash
-git clone https://github.com/SEU-USUARIO/SEU-REPOSITORIO.git
+git clone https://github.com/igorblacconaro/RickAndMortyApi-java.git
 ```
 
 ### 2. Acesse a pasta do projeto
 
 ```bash
-cd SEU-REPOSITORIO
+cd RickAndMortyApi-java
 ```
 
 ### 3. Compile o projeto
